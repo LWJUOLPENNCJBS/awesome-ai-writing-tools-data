@@ -1,0 +1,36 @@
+- id: ai-powered
+  name: "AI-Powered"
+- id: freemium
+  name: "Freemium"
+- id: free-plan
+  name: "Free Plan"
+- id: api
+  name: "API"
+- id: enterprise
+  name: "Enterprise"
+- id: paid
+  name: "Paid"
+- id: seo
+  name: "SEO"
+- id: fiction
+  name: "Fiction"
+- id: readability
+  name: "Readability"
+- id: collaboration
+  name: "Collaboration"
+- id: browser-extension
+  name: "Browser Extension"
+- id: integration
+  name: "Integration"
+- id: marketing
+  name: "Marketing"
+- id: open-source
+  name: "Open Source"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: multilingual
+  name: "Multilingual"
+- id: local
+  name: "Local"
+- id: design
+  name: "Design"

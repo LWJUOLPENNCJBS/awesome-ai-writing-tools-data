@@ -1,0 +1,12 @@
+name: "Frase"
+description: "Frase is an AI platform for SEO content creation and optimization. It analyzes search results to generate outlines and draft articles. The service is paid, with plans for individuals and teams."
+source_url: "https://www.frase.io/"
+category: "Long-Form & SEO Content"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "seo"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.frase.io.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.frase.io/>\n"
+updated_at: "2026-11-21 01:15"

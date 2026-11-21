@@ -1,0 +1,12 @@
+- id: writing-assistants
+  name: "Writing Assistants"
+- id: copywriting
+  name: "Copywriting"
+- id: long-form-and-seo-content
+  name: "Long-Form & SEO Content"
+- id: editing-and-grammar
+  name: "Editing & Grammar"
+- id: paraphrasing
+  name: "Paraphrasing"
+- id: open-source-and-local
+  name: "Open-Source & Local"

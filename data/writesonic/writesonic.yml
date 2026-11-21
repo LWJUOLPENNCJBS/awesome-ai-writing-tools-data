@@ -1,0 +1,13 @@
+name: "Writesonic"
+description: "Writesonic is an AI writer for SEO-optimized articles, ads, and product descriptions. It integrates with SurferSEO and offers bulk content generation. Access is freemium, with paid plans for higher word limits."
+source_url: "https://writesonic.com/"
+category: "Long-Form & SEO Content"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "free-plan"
+  - "api"
+  - "seo"
+icon_url: "https://icons.duckduckgo.com/ip3/writesonic.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://writesonic.com/>\n"
+updated_at: "2026-11-21 01:15"
