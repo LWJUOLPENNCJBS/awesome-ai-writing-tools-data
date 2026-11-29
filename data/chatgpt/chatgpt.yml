@@ -1,0 +1,38 @@
+name: ChatGPT
+description: ChatGPT is a large language model used for versatile writing tasks,
+  offering natural language understanding and accessibility through a
+  conversational interface. The listing describes it as open-source; no pricing
+  is specified on the source page.
+source_url: https://chat.openai.com
+category: Writing Assistants
+tags:
+  - AI-Powered
+  - Open Source
+featured: false
+markdown: >-
+  ## Overview
+
+
+  ChatGPT is a powerful language model applied to a wide range of writing and
+  content tasks through a chat-based interface.
+
+
+  ## Key Features
+
+
+  - Versatility across writing tasks
+
+  - Accessibility via conversational interface
+
+  - Natural language understanding
+
+  - Time efficiency for drafting and editing
+
+
+  ## Pricing
+
+
+  No pricing specified in the source listing.
+brand: OpenAI
+images: []
+updated_at: 2026-11-29 02:27
