@@ -1,10 +1,74 @@
-- url: "https://zapier.com/blog/best-ai-writing-generator/"
-  title: "Zapier — The 6 Best AI Writing Generators in 2026"
-- url: "https://www.futurepedia.io/ai-tools/writing-generators"
-  title: "Futurepedia — Writing Generators"
-- url: "https://www.futurepedia.io/ai-tools/copywriting-assistant"
-  title: "Futurepedia — Copywriting"
-- url: "https://www.saashub.com/best-writing-tools-software"
-  title: "SaaSHub — Writing Tools"
-- url: "https://github.com/topics/ai-writing"
-  title: "GitHub topic — `ai-writing` (1,972 repos)"
+- url: https://github.com/topics/ai-writing
+  normalized_url: https://github.com/topics/ai-writing
+  first_seen_at: 2026-11-29T02:24:25.853Z
+  last_attempted_at: 2026-11-29T02:24:25.853Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://github.com/topics/ai-writing"
+- url: https://grammarly.com
+  normalized_url: https://grammarly.com/
+  first_seen_at: 2026-11-29T02:24:50.816Z
+  last_attempted_at: 2026-11-29T02:24:50.816Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://grammarly.com"
+- url: https://www.copy.ai
+  normalized_url: https://www.copy.ai/
+  first_seen_at: 2026-11-29T02:25:27.234Z
+  last_attempted_at: 2026-11-29T02:25:27.234Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.copy.ai"
+- url: https://www.futurepedia.io/ai-tools/copywriting-assistant
+  normalized_url: https://www.futurepedia.io/ai-tools/copywriting-assistant
+  first_seen_at: 2026-11-29T02:21:53.902Z
+  last_attempted_at: 2026-11-29T02:21:53.902Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://www.futurepedia.io/ai-tools/copywriting-assistant"
+- url: https://www.futurepedia.io/ai-tools/writing-generators
+  normalized_url: https://www.futurepedia.io/ai-tools/writing-generators
+  first_seen_at: 2026-11-29T02:21:01.931Z
+  last_attempted_at: 2026-11-29T02:21:01.931Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://www.futurepedia.io/ai-tools/writing-generators"
+- url: https://www.jasper.ai
+  normalized_url: https://www.jasper.ai/
+  first_seen_at: 2026-11-29T02:25:09.766Z
+  last_attempted_at: 2026-11-29T02:25:09.766Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.jasper.ai"
+- url: https://www.saashub.com/best-writing-tools-software
+  normalized_url: https://www.saashub.com/best-writing-tools-software
+  first_seen_at: 2026-11-29T02:22:43.578Z
+  last_attempted_at: 2026-11-29T02:22:43.578Z
+  last_success_at: 2026-11-29T02:22:43.578Z
+  status: success
+  items_created: 6
+  pipeline: agent-pipeline
+- url: https://zapier.com/blog/best-ai-writing-generator/
+  normalized_url: https://zapier.com/blog/best-ai-writing-generator
+  first_seen_at: 2026-11-29T02:20:45.436Z
+  last_attempted_at: 2026-11-29T02:20:45.436Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL:
+    https://zapier.com/blog/best-ai-writing-generator/"
