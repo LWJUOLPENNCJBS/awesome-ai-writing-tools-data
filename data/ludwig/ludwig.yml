@@ -2,7 +2,8 @@ name: "Ludwig"
 description: "Sentence search engine that shows how phrases are used in published sources, helping writers check wording."
 source_url: "https://ludwig.guru/"
 category: "Editing & Grammar"
-tags: []
+tags:
+  - "academic"
 icon_url: "https://icons.duckduckgo.com/ip3/ludwig.guru.ico"
 markdown: "## Links\n\n- Website: <https://ludwig.guru/>\n"
 updated_at: "2026-12-07 17:24"
