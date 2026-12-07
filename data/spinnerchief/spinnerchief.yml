@@ -1,0 +1,10 @@
+name: "SpinnerChief"
+description: "Article spinning software with a desktop client and an online version."
+source_url: "https://www.spinnerchief.com/"
+category: "Paraphrasing"
+tags:
+  - "rewriting"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.spinnerchief.com.ico"
+markdown: "## Links\n\n- Website: <https://www.spinnerchief.com/>\n"
+updated_at: "2026-12-07 17:24"

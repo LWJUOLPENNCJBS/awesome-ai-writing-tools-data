@@ -1,0 +1,10 @@
+name: "Humbot"
+description: "Study and writing assistant that bundles several AI tools, including a humanizer for AI-generated text."
+source_url: "https://humbot.ai/"
+category: "Paraphrasing"
+tags:
+  - "ai-powered"
+  - "humanizer"
+icon_url: "https://icons.duckduckgo.com/ip3/humbot.ai.ico"
+markdown: "## Links\n\n- Website: <https://humbot.ai/>\n"
+updated_at: "2026-12-07 17:24"

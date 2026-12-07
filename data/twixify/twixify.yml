@@ -1,0 +1,10 @@
+name: "Twixify"
+description: "Tool that rewrites AI-generated text to read as human, with a free detector."
+source_url: "https://www.twixify.com/"
+category: "Paraphrasing"
+tags:
+  - "ai-powered"
+  - "humanizer"
+icon_url: "https://icons.duckduckgo.com/ip3/www.twixify.com.ico"
+markdown: "## Links\n\n- Website: <https://www.twixify.com/>\n"
+updated_at: "2026-12-07 17:24"

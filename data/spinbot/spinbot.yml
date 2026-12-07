@@ -1,0 +1,9 @@
+name: "Spinbot"
+description: "Free online article spinner that rewrites pasted text with synonym substitution."
+source_url: "https://spinbot.com/"
+category: "Paraphrasing"
+tags:
+  - "rewriting"
+icon_url: "https://icons.duckduckgo.com/ip3/spinbot.com.ico"
+markdown: "## Links\n\n- Website: <https://spinbot.com/>\n"
+updated_at: "2026-12-07 17:24"
