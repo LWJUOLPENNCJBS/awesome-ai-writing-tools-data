@@ -1,0 +1,10 @@
+name: "Elephas"
+description: "Mac and Windows app for private AI over a user's own documents, giving answers with cited sources while files stay on the computer."
+source_url: "https://elephas.app/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/elephas.app.ico"
+markdown: "## Links\n\n- Website: <https://elephas.app/>\n"
+updated_at: "2026-12-07 17:24"

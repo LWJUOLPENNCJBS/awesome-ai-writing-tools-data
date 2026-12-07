@@ -1,0 +1,10 @@
+name: "Spellbook"
+description: "Contract drafting and review assistant that works inside Microsoft Word."
+source_url: "https://spellbook.com/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "legal"
+icon_url: "https://icons.duckduckgo.com/ip3/spellbook.com.ico"
+markdown: "## Links\n\n- Website: <https://spellbook.com/>\n"
+updated_at: "2026-12-07 17:24"

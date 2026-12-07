@@ -1,0 +1,10 @@
+name: "Quillionz"
+description: "AI question generator for teachers that creates quizzes from text."
+source_url: "https://www.quillionz.com/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "academic"
+icon_url: "https://icons.duckduckgo.com/ip3/www.quillionz.com.ico"
+markdown: "## Links\n\n- Website: <https://www.quillionz.com/>\n"
+updated_at: "2026-12-07 17:24"

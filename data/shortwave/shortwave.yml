@@ -1,0 +1,10 @@
+name: "Shortwave"
+description: "Email client with an AI assistant that drafts replies and summarizes threads."
+source_url: "https://www.shortwave.com/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "email"
+icon_url: "https://icons.duckduckgo.com/ip3/www.shortwave.com.ico"
+markdown: "## Links\n\n- Website: <https://www.shortwave.com/>\n"
+updated_at: "2026-12-07 17:24"

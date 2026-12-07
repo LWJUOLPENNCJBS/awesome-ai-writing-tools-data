@@ -1,0 +1,11 @@
+name: "Text Blaze"
+description: "Chrome extension for text expansion that inserts snippets, templates and macros while typing."
+source_url: "https://blaze.today/"
+category: "Writing Assistants"
+tags:
+  - "freemium"
+  - "productivity"
+  - "browser-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/blaze.today.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://blaze.today/>\n"
+updated_at: "2026-12-07 17:24"

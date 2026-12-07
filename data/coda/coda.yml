@@ -1,0 +1,10 @@
+name: "Coda"
+description: "Document and workspace tool with an AI assistant that writes and summarizes in pages."
+source_url: "https://coda.io/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "editor"
+icon_url: "https://icons.duckduckgo.com/ip3/coda.io.ico"
+markdown: "## Links\n\n- Website: <https://coda.io/>\n"
+updated_at: "2026-12-07 17:24"

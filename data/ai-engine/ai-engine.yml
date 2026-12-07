@@ -1,0 +1,10 @@
+name: "AI Engine"
+description: "WordPress plugin that adds AI content generation, chatbots and playground tools to a site."
+source_url: "https://meowapps.com/ai-engine/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/meowapps.com.ico"
+markdown: "## Links\n\n- Website: <https://meowapps.com/ai-engine/>\n"
+updated_at: "2026-12-07 17:24"

@@ -1,0 +1,10 @@
+name: "Lavender"
+description: "Email coaching tool that scores sales emails and suggests rewrites inside Gmail and Outlook."
+source_url: "https://www.lavender.ai/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "email"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lavender.ai.ico"
+markdown: "## Links\n\n- Website: <https://www.lavender.ai/>\n"
+updated_at: "2026-12-07 17:24"

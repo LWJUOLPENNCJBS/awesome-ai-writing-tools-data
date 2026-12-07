@@ -1,0 +1,10 @@
+name: "Merlin"
+description: "Browser extension that brings an AI assistant into web pages and email for drafting and summarizing."
+source_url: "https://www.getmerlin.in/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "browser-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getmerlin.in.ico"
+markdown: "## Links\n\n- Website: <https://www.getmerlin.in/>\n"
+updated_at: "2026-12-07 17:24"

@@ -1,0 +1,9 @@
+name: "Dabble"
+description: "Novel writing app with plotting tools and goals, and an optional AI assistant for brainstorming and drafting."
+source_url: "https://www.dabblewriter.com/"
+category: "Writing Assistants"
+tags:
+  - "fiction"
+icon_url: "https://icons.duckduckgo.com/ip3/www.dabblewriter.com.ico"
+markdown: "## Links\n\n- Website: <https://www.dabblewriter.com/>\n"
+updated_at: "2026-12-07 17:24"

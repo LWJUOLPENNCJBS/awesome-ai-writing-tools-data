@@ -1,0 +1,10 @@
+name: "Mem"
+description: "Notes app with AI features that draft, search and organize notes."
+source_url: "https://mem.ai/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "note-taking"
+icon_url: "https://icons.duckduckgo.com/ip3/mem.ai.ico"
+markdown: "## Links\n\n- Website: <https://mem.ai/>\n"
+updated_at: "2026-12-07 17:24"

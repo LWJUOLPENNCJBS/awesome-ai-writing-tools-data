@@ -1,0 +1,10 @@
+name: "Monica"
+description: "AI assistant as a browser extension and app that writes, translates and summarizes text."
+source_url: "https://monica.im/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "browser-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/monica.im.ico"
+markdown: "## Links\n\n- Website: <https://monica.im/>\n"
+updated_at: "2026-12-07 17:24"

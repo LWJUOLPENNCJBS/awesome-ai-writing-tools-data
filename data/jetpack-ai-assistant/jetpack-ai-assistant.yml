@@ -1,0 +1,10 @@
+name: "Jetpack AI Assistant"
+description: "Jetpack AI lets users ask Claude or ChatGPT to change a WordPress site, from fixing a typo to rewriting many pages."
+source_url: "https://jetpack.com/ai/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/jetpack.com.ico"
+markdown: "## Links\n\n- Website: <https://jetpack.com/ai/>\n"
+updated_at: "2026-12-07 17:24"

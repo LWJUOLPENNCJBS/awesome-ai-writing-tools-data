@@ -1,0 +1,10 @@
+name: "MailMaestro (formerly Flowrite)"
+description: "Flowrite is now MailMaestro, an AI email writing assistant that drafts and replies to messages inside the mail client."
+source_url: "https://www.maestrolabs.com/flowrite"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "email"
+icon_url: "https://icons.duckduckgo.com/ip3/www.maestrolabs.com.ico"
+markdown: "## Links\n\n- Website: <https://www.maestrolabs.com/flowrite>\n"
+updated_at: "2026-12-07 17:24"
