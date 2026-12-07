@@ -34,3 +34,45 @@
   name: Local
 - id: design
   name: Design
+- id: chat-ui
+  name: "Chat UI"
+- id: editor
+  name: "Editor"
+- id: e-commerce
+  name: "E-commerce"
+- id: academic
+  name: "Academic"
+- id: desktop-app
+  name: "Desktop App"
+- id: productivity
+  name: "Productivity"
+- id: email
+  name: "Email"
+- id: research
+  name: "Research"
+- id: wordpress
+  name: "WordPress"
+- id: social-media
+  name: "Social Media"
+- id: rewriting
+  name: "Rewriting"
+- id: seo-tools
+  name: "SEO Tools"
+- id: humanizer
+  name: "Humanizer"
+- id: grammar
+  name: "Grammar"
+- id: legal
+  name: "Legal"
+- id: note-taking
+  name: "Note-Taking"
+- id: local-llm
+  name: "Local LLM"
+- id: plugin
+  name: "Plugin"
+- id: editing
+  name: "Editing"
+- id: grants
+  name: "Grants"
+- id: data-to-text
+  name: "Data-to-Text"
