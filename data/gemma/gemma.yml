@@ -3,7 +3,7 @@ description: "Google DeepMind's family of lightweight open-weight language model
 source_url: "https://deepmind.google/models/gemma/"
 category: "Open-Source & Local"
 tags:
-  - "local-llm"
+  - "local"
 icon_url: "https://icons.duckduckgo.com/ip3/deepmind.google.ico"
 markdown: "## Links\n\n- Website: <https://deepmind.google/models/gemma/>\n"
 updated_at: "2026-12-07 17:24"

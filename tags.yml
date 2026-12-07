@@ -44,8 +44,6 @@
   name: "Academic"
 - id: desktop-app
   name: "Desktop App"
-- id: productivity
-  name: "Productivity"
 - id: email
   name: "Email"
 - id: research
@@ -56,8 +54,6 @@
   name: "Social Media"
 - id: rewriting
   name: "Rewriting"
-- id: seo-tools
-  name: "SEO Tools"
 - id: humanizer
   name: "Humanizer"
 - id: grammar
@@ -66,13 +62,3 @@
   name: "Legal"
 - id: note-taking
   name: "Note-Taking"
-- id: local-llm
-  name: "Local LLM"
-- id: plugin
-  name: "Plugin"
-- id: editing
-  name: "Editing"
-- id: grants
-  name: "Grants"
-- id: data-to-text
-  name: "Data-to-Text"

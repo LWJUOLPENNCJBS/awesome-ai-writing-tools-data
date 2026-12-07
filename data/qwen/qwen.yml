@@ -3,7 +3,7 @@ description: "Alibaba's family of language models with many open-weight releases
 source_url: "https://qwen.ai/"
 category: "Open-Source & Local"
 tags:
-  - "local-llm"
+  - "local"
 icon_url: "https://icons.duckduckgo.com/ip3/qwen.ai.ico"
 markdown: "## Links\n\n- Website: <https://qwen.ai/>\n"
 updated_at: "2026-12-07 17:24"

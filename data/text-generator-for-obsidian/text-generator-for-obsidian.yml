@@ -4,7 +4,7 @@ source_url: "https://text-gen.com/"
 category: "Open-Source & Local"
 tags:
   - "open-source"
-  - "plugin"
+  - "integration"
   - "note-taking"
 icon_url: "https://icons.duckduckgo.com/ip3/text-gen.com.ico"
 markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://text-gen.com/>\n- Repository: <https://github.com/nhaouari/obsidian-textgenerator-plugin>\n\nLicense: MIT.\n"

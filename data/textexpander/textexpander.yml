@@ -2,8 +2,7 @@ name: "TextExpander"
 description: "Text replacement and shortcut app that inserts saved snippets from short abbreviations, with a free tier."
 source_url: "https://textexpander.com/"
 category: "Writing Assistants"
-tags:
-  - "productivity"
+tags: []
 icon_url: "https://icons.duckduckgo.com/ip3/textexpander.com.ico"
 markdown: "## Links\n\n- Website: <https://textexpander.com/>\n"
 updated_at: "2026-12-07 17:24"
