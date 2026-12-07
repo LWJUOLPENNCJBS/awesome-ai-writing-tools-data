@@ -1,0 +1,10 @@
+name: "Novelpad"
+description: "Online novel writing editor with structure tools and goal tracking."
+source_url: "https://novelpad.co/"
+category: "Writing Assistants"
+tags:
+  - "fiction"
+  - "editor"
+icon_url: "https://icons.duckduckgo.com/ip3/novelpad.co.ico"
+markdown: "## Links\n\n- Website: <https://novelpad.co/>\n"
+updated_at: "2026-12-07 17:24"

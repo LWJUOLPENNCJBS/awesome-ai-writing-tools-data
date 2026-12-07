@@ -1,0 +1,11 @@
+name: "AppFlowy"
+description: "Self-hosted workspace for teams, combining wikis, project tracking and flexible databases with AI kept private and data that stays under the team's control."
+source_url: "https://appflowy.com/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "editor"
+icon_url: "https://icons.duckduckgo.com/ip3/appflowy.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://appflowy.com/>\n- Repository: <https://github.com/AppFlowy-IO/AppFlowy>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:24"

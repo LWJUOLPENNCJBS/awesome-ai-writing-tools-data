@@ -1,0 +1,10 @@
+name: "Phrasly"
+description: "Humanizer and rewriter for AI-generated text with an AI checker."
+source_url: "https://phrasly.ai/"
+category: "Paraphrasing"
+tags:
+  - "ai-powered"
+  - "humanizer"
+icon_url: "https://icons.duckduckgo.com/ip3/phrasly.ai.ico"
+markdown: "## Links\n\n- Website: <https://phrasly.ai/>\n"
+updated_at: "2026-12-07 17:24"

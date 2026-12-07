@@ -1,0 +1,10 @@
+name: "AuthoredUp"
+description: "LinkedIn post editor extension that formats, previews and schedules posts, with AI writing help."
+source_url: "https://authoredup.com/"
+category: "Writing Assistants"
+tags:
+  - "social-media"
+  - "browser-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/authoredup.com.ico"
+markdown: "## Links\n\n- Website: <https://authoredup.com/>\n"
+updated_at: "2026-12-07 17:24"

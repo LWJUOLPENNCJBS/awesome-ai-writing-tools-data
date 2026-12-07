@@ -1,0 +1,10 @@
+name: "Compose AI"
+description: "Browser extension that autocompletes and drafts text as users type."
+source_url: "https://www.compose.ai/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "browser-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/www.compose.ai.ico"
+markdown: "## Links\n\n- Website: <https://www.compose.ai/>\n"
+updated_at: "2026-12-07 17:24"

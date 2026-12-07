@@ -1,0 +1,9 @@
+name: "Scribens"
+description: "Online grammar and style checker for English and French text."
+source_url: "https://www.scribens.com/"
+category: "Editing & Grammar"
+tags:
+  - "grammar"
+icon_url: "https://icons.duckduckgo.com/ip3/www.scribens.com.ico"
+markdown: "## Links\n\n- Website: <https://www.scribens.com/>\n"
+updated_at: "2026-12-07 17:24"

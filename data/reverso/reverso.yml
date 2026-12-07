@@ -1,0 +1,10 @@
+name: "Reverso"
+description: "Language tools that combine translation, a grammar and spell checker, and a paraphraser."
+source_url: "https://www.reverso.net/"
+category: "Editing & Grammar"
+tags:
+  - "freemium"
+  - "grammar"
+icon_url: "https://icons.duckduckgo.com/ip3/www.reverso.net.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.reverso.net/>\n"
+updated_at: "2026-12-07 17:24"

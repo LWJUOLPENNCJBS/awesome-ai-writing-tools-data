@@ -1,0 +1,10 @@
+name: "EssayGenius"
+description: "Essay writing assistant that suggests sentences and helps with citations and edits."
+source_url: "https://essaygenius.ai/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "academic"
+icon_url: "https://icons.duckduckgo.com/ip3/essaygenius.ai.ico"
+markdown: "## Links\n\n- Website: <https://essaygenius.ai/>\n"
+updated_at: "2026-12-07 17:24"

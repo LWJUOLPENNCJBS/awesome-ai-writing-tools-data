@@ -1,0 +1,9 @@
+name: "Blogify"
+description: "Turns videos, podcasts and recordings into blog posts."
+source_url: "https://blogify.ai/"
+category: "Long-Form & SEO Content"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/blogify.ai.ico"
+markdown: "## Links\n\n- Website: <https://blogify.ai/>\n"
+updated_at: "2026-12-07 17:24"

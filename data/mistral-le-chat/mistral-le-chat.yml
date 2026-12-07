@@ -1,0 +1,11 @@
+name: "Mistral Le Chat"
+description: "Chat assistant from Mistral AI for drafting, rewriting and summarizing text, available on the web and mobile."
+source_url: "https://chat.mistral.ai/"
+category: "Writing Assistants"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "chat-ui"
+icon_url: "https://icons.duckduckgo.com/ip3/chat.mistral.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://chat.mistral.ai/>\n"
+updated_at: "2026-12-07 17:24"

@@ -1,0 +1,11 @@
+name: "Chatbox"
+description: "Desktop chat client for OpenAI, Claude, Ollama and other models."
+source_url: "https://chatboxai.app/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "desktop-app"
+  - "chat-ui"
+icon_url: "https://icons.duckduckgo.com/ip3/chatboxai.app.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://chatboxai.app/>\n- Repository: <https://github.com/chatboxai/chatbox>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:24"

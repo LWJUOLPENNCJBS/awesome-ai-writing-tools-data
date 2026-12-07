@@ -1,0 +1,10 @@
+name: "Marlowe"
+description: "AI manuscript editor from Authors A.I. that reports on plot, pacing and style for novelists."
+source_url: "https://authors.ai/marlowe/"
+category: "Editing & Grammar"
+tags:
+  - "ai-powered"
+  - "fiction"
+icon_url: "https://icons.duckduckgo.com/ip3/authors.ai.ico"
+markdown: "## Links\n\n- Website: <https://authors.ai/marlowe/>\n"
+updated_at: "2026-12-07 17:24"

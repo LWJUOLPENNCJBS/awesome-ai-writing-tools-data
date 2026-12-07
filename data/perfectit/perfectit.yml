@@ -1,0 +1,10 @@
+name: "PerfectIt"
+description: "Proofreading add-in for Microsoft Word that checks consistency in spelling, hyphenation and style."
+source_url: "https://www.perfectit.com/"
+category: "Editing & Grammar"
+tags:
+  - "paid"
+  - "grammar"
+icon_url: "https://icons.duckduckgo.com/ip3/www.perfectit.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.perfectit.com/>\n"
+updated_at: "2026-12-07 17:24"

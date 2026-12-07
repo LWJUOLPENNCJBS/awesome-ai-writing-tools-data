@@ -1,0 +1,9 @@
+name: "Rewordify"
+description: "Tool that simplifies hard English passages by swapping in easier words, built for reading and vocabulary learning."
+source_url: "https://rewordify.com/"
+category: "Paraphrasing"
+tags:
+  - "academic"
+icon_url: "https://icons.duckduckgo.com/ip3/rewordify.com.ico"
+markdown: "## Links\n\n- Website: <https://rewordify.com/>\n"
+updated_at: "2026-12-07 17:24"

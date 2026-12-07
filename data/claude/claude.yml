@@ -1,0 +1,11 @@
+name: "Claude"
+description: "Anthropic's chat assistant that drafts, rewrites and summarizes text, and works with uploaded documents. Available on the web and in mobile and desktop apps."
+source_url: "https://claude.ai/"
+category: "Writing Assistants"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "chat-ui"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://claude.ai/>\n"
+updated_at: "2026-12-07 17:24"

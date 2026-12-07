@@ -1,0 +1,11 @@
+name: "PrivateGPT"
+description: "Open-source API layer that turns locally run models into applications that work over a user's own documents."
+source_url: "https://privategpt.dev/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "local"
+icon_url: "https://icons.duckduckgo.com/ip3/privategpt.dev.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://privategpt.dev/>\n- Repository: <https://github.com/zylon-ai/private-gpt>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:24"

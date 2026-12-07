@@ -1,0 +1,11 @@
+name: "LM Studio"
+description: "Desktop app for running local language models, whose site now features Bionic, an agent that creates documents, slides, PDFs and software."
+source_url: "https://lmstudio.ai/"
+category: "Open-Source & Local"
+tags:
+  - "free-plan"
+  - "local"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/lmstudio.ai.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://lmstudio.ai/>\n"
+updated_at: "2026-12-07 17:24"

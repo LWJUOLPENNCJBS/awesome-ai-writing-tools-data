@@ -1,0 +1,11 @@
+name: "Jenni AI"
+description: "AI writing assistant for academic papers that suggests continuations, inserts citations and rewrites passages in an editor."
+source_url: "https://jenni.ai/"
+category: "Writing Assistants"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "academic"
+icon_url: "https://icons.duckduckgo.com/ip3/jenni.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://jenni.ai/>\n"
+updated_at: "2026-12-07 17:24"

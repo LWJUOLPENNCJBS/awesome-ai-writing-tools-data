@@ -1,0 +1,10 @@
+name: "FeedHive"
+description: "Social media scheduling tool that connects to ChatGPT or Claude so an AI agent can plan, write and schedule posts, with the user approving them."
+source_url: "https://www.feedhive.com/"
+category: "Copywriting"
+tags:
+  - "ai-powered"
+  - "social-media"
+icon_url: "https://icons.duckduckgo.com/ip3/www.feedhive.com.ico"
+markdown: "## Links\n\n- Website: <https://www.feedhive.com/>\n"
+updated_at: "2026-12-07 17:24"

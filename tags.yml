@@ -34,3 +34,31 @@
   name: Local
 - id: design
   name: Design
+- id: chat-ui
+  name: "Chat UI"
+- id: editor
+  name: "Editor"
+- id: e-commerce
+  name: "E-commerce"
+- id: academic
+  name: "Academic"
+- id: desktop-app
+  name: "Desktop App"
+- id: email
+  name: "Email"
+- id: research
+  name: "Research"
+- id: wordpress
+  name: "WordPress"
+- id: social-media
+  name: "Social Media"
+- id: rewriting
+  name: "Rewriting"
+- id: humanizer
+  name: "Humanizer"
+- id: grammar
+  name: "Grammar"
+- id: legal
+  name: "Legal"
+- id: note-taking
+  name: "Note-Taking"

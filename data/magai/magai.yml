@@ -1,0 +1,10 @@
+name: "Magai"
+description: "Workspace that gives access to several AI models for writing and chat in one interface."
+source_url: "https://magai.co/"
+category: "Writing Assistants"
+tags:
+  - "ai-powered"
+  - "chat-ui"
+icon_url: "https://icons.duckduckgo.com/ip3/magai.co.ico"
+markdown: "## Links\n\n- Website: <https://magai.co/>\n"
+updated_at: "2026-12-07 17:24"

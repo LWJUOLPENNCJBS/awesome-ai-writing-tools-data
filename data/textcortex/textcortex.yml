@@ -1,0 +1,11 @@
+name: "TextCortex"
+description: "AI writing assistant that works as a browser extension and web app, generating and rewriting text across sites, email and documents."
+source_url: "https://textcortex.com/"
+category: "Writing Assistants"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "browser-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/textcortex.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://textcortex.com/>\n"
+updated_at: "2026-12-07 17:24"

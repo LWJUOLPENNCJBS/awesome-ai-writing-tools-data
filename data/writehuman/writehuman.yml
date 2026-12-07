@@ -1,0 +1,10 @@
+name: "WriteHuman"
+description: "Humanizer tool that reworks AI-generated text into more natural phrasing."
+source_url: "https://writehuman.ai/"
+category: "Paraphrasing"
+tags:
+  - "ai-powered"
+  - "humanizer"
+icon_url: "https://icons.duckduckgo.com/ip3/writehuman.ai.ico"
+markdown: "## Links\n\n- Website: <https://writehuman.ai/>\n"
+updated_at: "2026-12-07 17:24"
