@@ -1,0 +1,11 @@
+name: "STORM"
+description: "Stanford research system that researches a topic and writes a cited, Wikipedia-style article; code is open source."
+source_url: "https://storm.genie.stanford.edu/"
+category: "Long-Form & SEO Content"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "research"
+icon_url: "https://icons.duckduckgo.com/ip3/storm.genie.stanford.edu.ico"
+markdown: "## Links\n\n- Website: <https://storm.genie.stanford.edu/>\n- Repository: <https://github.com/stanford-oval/storm>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:24"

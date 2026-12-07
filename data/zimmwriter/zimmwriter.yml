@@ -1,0 +1,10 @@
+name: "ZimmWriter"
+description: "Desktop application for Windows that generates bulk articles and lets users bring their own model API keys."
+source_url: "https://www.zimmwriter.com/"
+category: "Long-Form & SEO Content"
+tags:
+  - "ai-powered"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zimmwriter.com.ico"
+markdown: "## Links\n\n- Website: <https://www.zimmwriter.com/>\n"
+updated_at: "2026-12-07 17:24"
