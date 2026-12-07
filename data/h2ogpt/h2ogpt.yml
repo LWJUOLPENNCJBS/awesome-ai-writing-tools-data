@@ -1,0 +1,10 @@
+name: "h2oGPT"
+description: "Open-source toolkit for chatting with documents using local models, with a web interface."
+source_url: "https://gpt.h2o.ai/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "local-llm"
+icon_url: "https://icons.duckduckgo.com/ip3/gpt.h2o.ai.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://gpt.h2o.ai/>\n- Repository: <https://github.com/h2oai/h2ogpt>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:24"

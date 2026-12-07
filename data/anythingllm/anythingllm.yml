@@ -1,0 +1,11 @@
+name: "AnythingLLM"
+description: "Application that lets users chat with their documents using local or hosted models, as a desktop app or Docker deployment."
+source_url: "https://anythingllm.com/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "chat-ui"
+icon_url: "https://icons.duckduckgo.com/ip3/anythingllm.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://anythingllm.com/>\n- Repository: <https://github.com/Mintplex-Labs/anything-llm>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:24"

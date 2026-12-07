@@ -1,0 +1,11 @@
+name: "Open WebUI"
+description: "Self-hosted chat interface for Ollama and OpenAI-compatible servers, with document chat and prompt libraries."
+source_url: "https://openwebui.com/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "chat-ui"
+icon_url: "https://icons.duckduckgo.com/ip3/openwebui.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://openwebui.com/>\n- Repository: <https://github.com/open-webui/open-webui>\n"
+updated_at: "2026-12-07 17:24"

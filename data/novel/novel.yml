@@ -1,0 +1,10 @@
+name: "Novel"
+description: "Open-source Notion-style editor component with AI autocomplete that developers embed in their own apps."
+source_url: "https://novel.sh/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "editor"
+icon_url: "https://icons.duckduckgo.com/ip3/novel.sh.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://novel.sh/>\n- Repository: <https://github.com/steven-tey/novel>\n\nLicense: Apache-2.0.\n"
+updated_at: "2026-12-07 17:24"

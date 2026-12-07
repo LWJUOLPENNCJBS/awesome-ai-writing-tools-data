@@ -1,0 +1,11 @@
+name: "Jan"
+description: "Open-source desktop assistant that runs language models offline and can also connect to remote model providers."
+source_url: "https://jan.ai/"
+category: "Open-Source & Local"
+tags:
+  - "open-source"
+  - "local-llm"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/jan.ai.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jan.ai/>\n- Repository: <https://github.com/janhq/jan>\n"
+updated_at: "2026-12-07 17:24"
