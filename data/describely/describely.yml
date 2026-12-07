@@ -1,0 +1,10 @@
+name: "Describely"
+description: "Product description generator for e-commerce catalogs that works in bulk from product data."
+source_url: "https://describely.ai/"
+category: "Copywriting"
+tags:
+  - "ai-powered"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/describely.ai.ico"
+markdown: "## Links\n\n- Website: <https://describely.ai/>\n"
+updated_at: "2026-12-07 17:24"
