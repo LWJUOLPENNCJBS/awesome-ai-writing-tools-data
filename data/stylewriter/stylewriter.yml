@@ -1,0 +1,11 @@
+name: "StyleWriter"
+description: "Plain-English editing software that flags long sentences, jargon and passive phrasing in Word documents."
+source_url: "https://www.editorsoftware.com/stylewriter/"
+category: "Editing & Grammar"
+tags:
+  - "paid"
+  - "grammar"
+  - "desktop-app"
+icon_url: "https://icons.duckduckgo.com/ip3/www.editorsoftware.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.editorsoftware.com/stylewriter/>\n"
+updated_at: "2026-12-07 17:24"

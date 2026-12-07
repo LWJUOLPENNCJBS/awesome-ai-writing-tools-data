@@ -1,0 +1,10 @@
+name: "Scribbr AI Proofreader"
+description: "Online proofreader from Scribbr that corrects grammar, spelling and punctuation in documents, aimed at students."
+source_url: "https://www.scribbr.com/ai-proofreader/"
+category: "Editing & Grammar"
+tags:
+  - "ai-powered"
+  - "academic"
+icon_url: "https://icons.duckduckgo.com/ip3/www.scribbr.com.ico"
+markdown: "## Links\n\n- Website: <https://www.scribbr.com/ai-proofreader/>\n"
+updated_at: "2026-12-07 17:24"

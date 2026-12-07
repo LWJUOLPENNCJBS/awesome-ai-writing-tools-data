@@ -1,0 +1,9 @@
+name: "Readable"
+description: "Readability tool that scores text and highlights hard sentences for website and marketing copy."
+source_url: "https://readable.com/"
+category: "Editing & Grammar"
+tags:
+  - "grammar"
+icon_url: "https://icons.duckduckgo.com/ip3/readable.com.ico"
+markdown: "## Links\n\n- Website: <https://readable.com/>\n"
+updated_at: "2026-12-07 17:24"

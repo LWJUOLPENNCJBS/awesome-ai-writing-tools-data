@@ -1,0 +1,10 @@
+name: "WordRake"
+description: "Editing add-in for Word and Outlook that suggests cuts to make professional writing concise."
+source_url: "https://www.wordrake.com/"
+category: "Editing & Grammar"
+tags:
+  - "paid"
+  - "legal"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wordrake.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.wordrake.com/>\n"
+updated_at: "2026-12-07 17:24"

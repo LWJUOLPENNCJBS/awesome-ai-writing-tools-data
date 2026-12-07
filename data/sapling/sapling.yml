@@ -1,0 +1,11 @@
+name: "Sapling"
+description: "Language model toolkit with an API and SDK for grammar and spell checking, autocomplete and AI-text detection, aimed at developers and enterprise teams."
+source_url: "https://sapling.ai/"
+category: "Editing & Grammar"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "browser-extension"
+icon_url: "https://icons.duckduckgo.com/ip3/sapling.ai.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://sapling.ai/>\n"
+updated_at: "2026-12-07 17:24"
